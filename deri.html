@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Form Pendaftaran</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="form-card">
+        <h2>Pendaftaran Online</h2>
+
+        <form action="URL_WEB_APP_KAMU" method="POST">
+          <label>Nama Lengkap</label>
+          <input
+            type="text"
+            name="nama"
+            placeholder="Masukkan nama lengkap..."
+            required
+          />
+
+          <label>Email</label>
+          <input
+            type="email"
+            name="email"
+            placeholder="contoh@email.com"
+            required
+          />
+
+          <label>Nomor HP</label>
+          <input
+            type="text"
+            name="nomor"
+            placeholder="Masukkan nomor aktif"
+            required
+          />
+
+          <label>Alamat Lengkap</label>
+          <textarea
+            name="alamat"
+            placeholder="Tulis alamat anda..."
+            rows="3"
+            required
+          ></textarea>
+
+          <label>Pesan / Keterangan Tambahan</label>
+          <textarea
+            name="pesan"
+            placeholder="Pesan tambahan (opsional)"
+            rows="3"
+          ></textarea>
+
+          <button type="submit">Kirim Data</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
